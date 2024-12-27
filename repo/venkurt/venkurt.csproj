@@ -1,0 +1,51 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net9.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <PackageReference Include="LibGit2Sharp.NativeBinaries" Version="2.0.323" />
+      <PackageReference Include="Microsoft.CodeAnalysis.CSharp.Scripting" Version="4.12.0" />
+      <PackageReference Include="Microsoft.CodeAnalysis.Scripting" Version="4.12.0" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <None Update="Etc\phil.patch">
+        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      </None>
+    </ItemGroup>
+
+    <ItemGroup>
+      <Reference Include="LibGit2Sharp">
+        <HintPath>..\..\libgit2sharp\repo\artifacts\bin\LibGit2Sharp\release\LibGit2Sharp.dll</HintPath>
+      </Reference>
+    </ItemGroup>
+
+    <ItemGroup>
+      <None Include="Etc\desuStuff\phil.patch">
+        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      </None>
+    </ItemGroup>
+
+    <ItemGroup>
+      <None Include="Etc\desuStuff\downmix\index.ts">
+        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      </None>
+      <None Include="Etc\desuStuff\fake-deafen\index.tsx">
+        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      </None>
+    </ItemGroup>
+
+    <Target Name="BuildAllFiles" AfterTargets="Build">
+        <ItemGroup>
+            <Files Include="Modules\*.cs" />
+        </ItemGroup>
+        <Exec Command="csc /target:library /out:bin\Release\net9.0\modules\%(Files.Filename).dll %(Files.Identity) /reference:&quot;C:\Program Files\dotnet\sdk\9.0.101\Microsoft\Microsoft.NET.Build.Extensions\net461\lib\netstandard.dll&quot; /reference:&quot;C:\Program Files\dotnet\sdk\9.0.101\Microsoft\Microsoft.NET.Build.Extensions\net461\lib\System.Runtime.dll&quot; /reference:&quot;C:\Users\knight\Desktop\proj\venkurt\libgit2sharp\repo\artifacts\bin\LibGit2Sharp\release\LibGit2Sharp.dll&quot; /reference:bin\Release\net9.0\venkurt.dll" />
+    </Target>
+
+
+</Project>
