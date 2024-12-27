@@ -23,19 +23,6 @@ if %errorlevel% neq 0 (
     echo .NET SDK is installed.
 )
 
-:: Check if dotnet-script is installed
-dotnet-script --version >nul 2>&1
-if %errorlevel% neq 0 (
-    echo dotnet-script is not installed. Installing dotnet-script...
-    dotnet tool install -g dotnet-script
-    if %errorlevel% neq 0 (
-        echo Failed to install dotnet-script. Exiting.
-        exit /b 1
-    )
-) else (
-    echo dotnet-script is installed.
-)
-
 echo All required components are installed.
 
 echo Running build script...
