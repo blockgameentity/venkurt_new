@@ -1,7 +1,7 @@
-diff --git a/src/venkurt/philsPluginLibrary/components/settingsPanel/SettingsPanelButton.tsx b/src/venkurt/philsPluginLibrary/components/settingsPanel/SettingsPanelButton.tsx
+diff --git a/src/userplugins/philsPluginLibrary/components/settingsPanel/SettingsPanelButton.tsx b/src/userplugins/philsPluginLibrary/components/settingsPanel/SettingsPanelButton.tsx
 index 5531d7ea..f4e1fa38 100644
---- a/src/venkurt/philsPluginLibrary/components/settingsPanel/SettingsPanelButton.tsx
-+++ b/src/venkurt/philsPluginLibrary/components/settingsPanel/SettingsPanelButton.tsx
+--- a/src/userplugins/philsPluginLibrary/components/settingsPanel/SettingsPanelButton.tsx
++++ b/src/userplugins/philsPluginLibrary/components/settingsPanel/SettingsPanelButton.tsx
 @@ -28,6 +28,13 @@ export interface SettingsPanelButtonProps extends Partial<React.ComponentProps<t
  }
  
@@ -16,10 +16,10 @@ index 5531d7ea..f4e1fa38 100644
      return (
          <Button
              size={Button.Sizes.SMALL}
-diff --git a/src/venkurt/philsPluginLibrary/icons/index.tsx b/src/venkurt/philsPluginLibrary/icons/index.tsx
+diff --git a/src/userplugins/philsPluginLibrary/icons/index.tsx b/src/userplugins/philsPluginLibrary/icons/index.tsx
 index 726a6782..dd424f2c 100644
---- a/src/venkurt/philsPluginLibrary/icons/index.tsx
-+++ b/src/venkurt/philsPluginLibrary/icons/index.tsx
+--- a/src/userplugins/philsPluginLibrary/icons/index.tsx
++++ b/src/userplugins/philsPluginLibrary/icons/index.tsx
 @@ -140,3 +140,64 @@ export const MicrophoneSettingsIcon =
                  vectorEffect="non-scaling-stroke"
              ></path>
@@ -85,10 +85,10 @@ index 726a6782..dd424f2c 100644
 +    );
 +};
 +
-diff --git a/src/venkurt/philsPluginLibrary/patches/audio.ts b/src/venkurt/philsPluginLibrary/patches/audio.ts
+diff --git a/src/userplugins/philsPluginLibrary/patches/audio.ts b/src/userplugins/philsPluginLibrary/patches/audio.ts
 index 005a5330..383ac197 100644
---- a/src/venkurt/philsPluginLibrary/patches/audio.ts
-+++ b/src/venkurt/philsPluginLibrary/patches/audio.ts
+--- a/src/userplugins/philsPluginLibrary/patches/audio.ts
++++ b/src/userplugins/philsPluginLibrary/patches/audio.ts
 @@ -21,9 +21,11 @@ import { lodash } from "@webpack/common";
  
  import { MicrophoneProfile, MicrophoneStore } from "../../betterMicrophone.desktop/stores";
