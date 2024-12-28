@@ -1,6 +1,23 @@
-﻿namespace venkurt.Modules;
+﻿using System;
+using System.IO;
+using venkurt;
+
+namespace venkurt.Modules;
 
 public class ThemeInstaller
 {
+
     
+    public ThemeInstaller()
+    {
+        var cssUrls = new[]
+            { "https://raw.githubusercontent.com/tom22k/discord-css/main/Themes/SpotifyRedesignV2.css" };
+
+        foreach (var url in cssUrls)
+        {
+            Builder.DownloadFile(url,
+                Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "Equicord",
+                    "themes", url.Substring(url.LastIndexOf("/", StringComparison.Ordinal)+1)));
+        }
+    }
 }

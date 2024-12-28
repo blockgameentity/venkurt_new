@@ -8,16 +8,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1e12356f-6aec-4d8c-8a4f-3856c255e206" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/../libgit2sharp/repo/.idea/.idea.LibGit2Sharp/.idea/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../libgit2sharp/repo/.idea/.idea.LibGit2Sharp/.idea/indexLayout.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/../libgit2sharp/repo/.idea/.idea.LibGit2Sharp/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/venkurt/Modules/d3sox.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/venkurt/Modules/kyuuhachi.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../.vscode/launch.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../build.cmd" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../modules/desuStuff.csx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../omnisharp.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/../src/main.csx" beforeDir="false" />
+      <change afterPath="$PROJECT_DIR$/venkurt/Modules/ThemeInstaller.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.venkurt/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.venkurt/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/venkurt/Builder.cs" beforeDir="false" afterPath="$PROJECT_DIR$/venkurt/Builder.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/venkurt/venkurt.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/venkurt/venkurt.csproj" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -92,6 +86,8 @@
       <workItem from="1735334383161" duration="4535000" />
       <workItem from="1735338980493" duration="236000" />
       <workItem from="1735339227169" duration="3498000" />
+      <workItem from="1735343056094" duration="359000" />
+      <workItem from="1735347495010" duration="1281000" />
     </task>
     <servers />
   </component>

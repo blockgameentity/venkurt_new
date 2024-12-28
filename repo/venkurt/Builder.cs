@@ -45,4 +45,16 @@ public static class Builder
         using var repo = new Repository(dirName);
         repo.ApplyPatchFile(patchFile);
     }
+    
+    public static void DownloadFile(string fileUrl, string filePath)
+    {
+        using var client = new HttpClient();
+        var response = client.GetAsync(fileUrl).Result;
+
+        response.EnsureSuccessStatusCode();
+
+        var fileBytes = response.Content.ReadAsByteArrayAsync().Result;
+
+        File.WriteAllBytes(filePath, fileBytes);
+    }
 }

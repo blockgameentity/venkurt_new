@@ -1,5 +1,5 @@
-venkurt\obj
-venkurt\bin
+venkurt/obj/
+venkurt/bin/
 
 
 #ignore thumbnails created by windows
@@ -43,3 +43,5 @@ _ReSharper*/
 _NCrunch_LibGit2Sharp/
 artifacts/
 worktree.playlist
+
+.idea/
