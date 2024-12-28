@@ -14,7 +14,7 @@ public class kyuuhachi
 
         foreach (var dir in new DirectoryInfo(folder).EnumerateDirectories())
         {
-            dir.MoveTo(Path.Combine(Builder.GetPath(), "src", "venkurt", dir.Name));
+            dir.MoveTo(Path.Combine(Builder.GetPath(), "src", "userplugins", dir.Name));
         }
     }
 }

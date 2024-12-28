@@ -32,7 +32,7 @@ public class desuStuff
         foreach (var folder in folders)
         {
             Directory.Move(Path.Combine(folder2, "src", "plugins", folder),
-                Path.Combine(Builder.GetPath(), "src", "venkurt", folder));
+                Path.Combine(Builder.GetPath(), "src", "userplugins", folder));
         }
 
         var etcPath = Path.Combine(Directory.GetCurrentDirectory(), "Etc", "desuStuff");
@@ -42,7 +42,7 @@ public class desuStuff
         // throw in fake deafen and downmix
         foreach (var plugin in new DirectoryInfo(etcPath).EnumerateDirectories())
         {
-            CopyDirectory(plugin.FullName, Path.Combine(Builder.GetPath(), "src", "venkurt", plugin.Name));
+            CopyDirectory(plugin.FullName, Path.Combine(Builder.GetPath(), "src", "userplugins", plugin.Name));
         }
         
     }

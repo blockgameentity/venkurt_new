@@ -15,7 +15,7 @@ public class d3sox
         foreach (var dir in new DirectoryInfo(Path.Combine(folder, "src", "plugins-extra"))
                      .EnumerateDirectories())
         {
-            dir.MoveTo(Path.Combine(Builder.GetPath(), "src", "venkurt", dir.Name));
+            dir.MoveTo(Path.Combine(Builder.GetPath(), "src", "userplugins", dir.Name));
         }
     }
 }

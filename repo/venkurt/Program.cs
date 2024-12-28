@@ -18,8 +18,8 @@ Builder.Install();
 
 Directory.CreateDirectory("random");
 
-if (!Directory.Exists(Path.Combine(Builder.GetPath(), "src", "venkurt")))
-    Directory.CreateDirectory(Path.Combine(Builder.GetPath(), "src", "venkurt"));
+if (!Directory.Exists(Path.Combine(Builder.GetPath(), "src", "userplugins")))
+    Directory.CreateDirectory(Path.Combine(Builder.GetPath(), "src", "userplugins"));
 
 Plugins.Load();
 

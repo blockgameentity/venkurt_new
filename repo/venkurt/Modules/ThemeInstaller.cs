@@ -6,8 +6,6 @@ namespace venkurt.Modules;
 
 public class ThemeInstaller
 {
-
-    
     public ThemeInstaller()
     {
         var cssUrls = new[]
