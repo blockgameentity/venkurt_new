@@ -101,3 +101,17 @@ index 005a5330..383ac197 100644
          audioEncoder: {
              ...connection.getCodecOptions("opus").audioEncoder,
          },
+diff --git a/src/userplugins/philsPluginLibrary/index.tsx b/src/userplugins/philsPluginLibrary/index.tsx
+index 24edc4f..227f404 100644
+--- a/src/userplugins/philsPluginLibrary/index.tsx
++++ b/src/userplugins/philsPluginLibrary/index.tsx
+@@ -19,7 +19,7 @@
+ import { Devs } from "@utils/constants";
+ import definePlugin from "@utils/types";
+ 
+-import { fakeD } from "../fakeDeafen";
++import { fakeD } from "../fake-deafen";
+ import { replacedUserPanelComponent } from "./patches";
+ 
+ const plugin = definePlugin({
+
