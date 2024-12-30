@@ -1,4 +1,4 @@
-import { Calendar, Home, Inbox, Search, Settings } from "lucide-react"
+import { Calendar, Contact, Home, Settings, Store } from "lucide-react"
 
 import {
   Sidebar,
@@ -11,32 +11,26 @@ import {
   SidebarMenuItem,
 } from "@/components/ui/sidebar"
 
-// Menu items.
 const items = [
   {
     title: "Home",
-    url: "#",
+    url: "/",
     icon: Home,
   },
   {
-    title: "Inbox",
-    url: "#",
-    icon: Inbox,
-  },
-  {
-    title: "Calendar",
-    url: "#",
-    icon: Calendar,
-  },
-  {
-    title: "Search",
-    url: "#",
-    icon: Search,
+    title: "Store",
+    url: "/store",
+    icon: Store,
   },
   {
     title: "Settings",
-    url: "#",
+    url: "/settings",
     icon: Settings,
+  },
+  {
+    title: "Contact",
+    url: "/contact",
+    icon: Contact,
   },
 ]
 
@@ -45,7 +39,7 @@ export function AppSidebar() {
     <Sidebar>
       <SidebarContent>
         <SidebarGroup>
-          <SidebarGroupLabel>Application</SidebarGroupLabel>
+          <SidebarGroupLabel>venkurt</SidebarGroupLabel>
           <SidebarGroupContent>
             <SidebarMenu>
               {items.map((item) => (

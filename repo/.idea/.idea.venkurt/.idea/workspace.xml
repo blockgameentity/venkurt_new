@@ -8,10 +8,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1e12356f-6aec-4d8c-8a4f-3856c255e206" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/venkurt/Modules/ThemeInstaller.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.venkurt/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.venkurt/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/venkurt/Builder.cs" beforeDir="false" afterPath="$PROJECT_DIR$/venkurt/Builder.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/venkurt/venkurt.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/venkurt/venkurt.csproj" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -87,8 +84,33 @@
       <workItem from="1735338980493" duration="236000" />
       <workItem from="1735339227169" duration="3498000" />
       <workItem from="1735343056094" duration="359000" />
-      <workItem from="1735347495010" duration="1281000" />
+      <workItem from="1735347495010" duration="4556000" />
     </task>
+    <task id="LOCAL-00001" summary="fix">
+      <option name="closed" value="true" />
+      <created>1735350671396</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1735350671396</updated>
+    </task>
+    <task id="LOCAL-00002" summary="aaa">
+      <option name="closed" value="true" />
+      <created>1735351191367</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1735351191367</updated>
+    </task>
+    <task id="LOCAL-00003" summary="fix nigger">
+      <option name="closed" value="true" />
+      <created>1735351864483</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1735351864483</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -98,5 +120,9 @@
   <component name="UnityProjectConfiguration" hasMinimizedUI="false" />
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
+    <MESSAGE value="fix" />
+    <MESSAGE value="aaa" />
+    <MESSAGE value="fix nigger" />
+    <option name="LAST_COMMIT_MESSAGE" value="fix nigger" />
   </component>
 </project>
