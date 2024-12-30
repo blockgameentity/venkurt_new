@@ -1,0 +1,19 @@
+---
+import ReactLayout from '../components/layout.tsx'; // Adjust the path to your React layout file
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+    <title>venkurt</title>
+  </head>
+  <body>
+    <ReactLayout client:load>
+      <slot />
+    </ReactLayout>
+  </body>
+</html>
