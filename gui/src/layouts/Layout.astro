@@ -11,9 +11,14 @@ import ReactLayout from '../components/layout.tsx'; // Adjust the path to your R
     <meta name="generator" content={Astro.generator} />
     <title>venkurt</title>
   </head>
-  <body class="dark">
+  <body class="dark h-screen flex">
     <ReactLayout client:load>
-      <slot />
+      <div class="">
+        <!-- Sidebar or other content if any -->
+        <div class="flex-grow flex items-center justify-center">
+          <slot />
+        </div>
+      </div>
     </ReactLayout>
   </body>
 </html>
