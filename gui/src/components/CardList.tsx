@@ -48,21 +48,7 @@ const CardList = () => {
       ) : (
         filesList.map((file) => (
           <Card key={file} className="relative p-4 shadow-md" style={{width: "10rem"}}>
-            {/* Checkbox in the top right corner */}
-            <input
-              type="checkbox"
-              checked={enabledFiles[file] || false}
-              readOnly
-              className="absolute top-2 right-2" style={{backgroundColor: "var(--background)"}}
-            />
             <h3 className="text-lg font-semibold">{file}</h3>
-            <Button
-              variant="outline"
-              className="mt-2"
-              onClick={() => toggleEnable(file)}
-            >
-              {enabledFiles[file] ? 'Disable' : 'Enable'}
-            </Button>
           </Card>
         ))
       )}

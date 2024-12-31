@@ -18,7 +18,7 @@ const items = [
     icon: Home,
   },
   {
-    title: "Store",
+    title: "Modules",
     url: "/store",
     icon: Store,
   },
