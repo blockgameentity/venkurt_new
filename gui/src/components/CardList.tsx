@@ -1,13 +1,11 @@
 import { useState, useEffect } from 'react';
-import { Button } from './ui/button';
 import { Card } from './ui/card';
 import { invoke } from '@tauri-apps/api/core';
 
-const CardList = () => {
+const CardList = ({ searchTerm }: { searchTerm: string }) => {
   const [filesList, setFilesList] = useState<string[]>([]);
   const [loading, setLoading] = useState<boolean>(true);
   const [error, setError] = useState<string | null>(null);
-  const [enabledFiles, setEnabledFiles] = useState<{ [key: string]: boolean }>({});
 
   useEffect(() => {
     const fetchData = async () => {
@@ -26,13 +24,6 @@ const CardList = () => {
     fetchData();
   }, []);
 
-  const toggleEnable = (file: string) => {
-    setEnabledFiles((prev) => ({
-      ...prev,
-      [file]: !prev[file], // Toggle the enabled state for the clicked file
-    }));
-  };
-
   if (loading) {
     return <p>Loading...</p>;
   }
@@ -41,14 +32,21 @@ const CardList = () => {
     return <p>{error}</p>;
   }
 
+  // Filter files based on search term
+  const filteredFiles = filesList.filter((file) =>
+    file.toLowerCase().includes(searchTerm.toLowerCase())
+  );
+
   return (
     <div className="grid grid-cols-3 gap-4">
-      {filesList.length === 0 ? (
-        <p>No files found in the modules folder.</p>
+      {filteredFiles.length === 0 ? (
+        <p>No files match the search criteria.</p>
       ) : (
-        filesList.map((file) => (
-          <Card key={file} className="relative p-4 shadow-md" style={{width: "10rem"}}>
-            <h3 className="text-lg font-semibold">{file}</h3>
+        filteredFiles.map((file) => (
+          <Card key={file} className="relative p-4 shadow-md" style={{ width: '10rem' }}>
+            <h3 className="text-lg font-semibold">
+              {file.slice(0, file.lastIndexOf('.dll'))}
+            </h3>
           </Card>
         ))
       )}

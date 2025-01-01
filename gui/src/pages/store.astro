@@ -1,11 +1,10 @@
 ---
 import '@/styles/globals.css';
 import Layout from '../layouts/Layout.astro';
-import CardList from '@/components/CardList';
+import ParentComponent from '@/components/SearchInput';
+
 ---
 
 <Layout>
-	<div class="d" style="width: 30rem;">
-		<CardList client:only />
-	</div>
+	<ParentComponent client:only="react" />
 </Layout>

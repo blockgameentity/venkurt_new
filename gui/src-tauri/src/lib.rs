@@ -1,7 +1,6 @@
 use tauri::command;
 use std::fs;
 use std::path::Path;
-use std::io;
 
 #[command]
 fn read_directory(path: String) -> Result<Vec<String>, String> {
