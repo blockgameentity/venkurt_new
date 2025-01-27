@@ -41,12 +41,5 @@
       </None>
     </ItemGroup>
 
-    <Target Name="BuildAllFiles" AfterTargets="Build">
-        <ItemGroup>
-            <Files Include="Modules\*.cs" />
-        </ItemGroup>
-        <Exec Command="csc /target:library /out:bin\Release\net9.0\modules\%(Files.Filename).dll %(Files.Identity) /reference:&quot;C:\Program Files\dotnet\sdk\9.0.101\Microsoft\Microsoft.NET.Build.Extensions\net461\lib\netstandard.dll&quot; /reference:&quot;C:\Program Files\dotnet\sdk\9.0.101\Microsoft\Microsoft.NET.Build.Extensions\net461\lib\System.Runtime.dll&quot; /reference:&quot;C:\Users\knight\Desktop\proj\venkurt\libgit2sharp\repo\artifacts\bin\LibGit2Sharp\release\LibGit2Sharp.dll&quot; /reference:bin\Release\net9.0\venkurt.dll" />
-    </Target>
-
 
 </Project>

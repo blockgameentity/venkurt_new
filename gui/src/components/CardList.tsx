@@ -10,7 +10,7 @@ const CardList = ({ searchTerm }: { searchTerm: string }) => {
   useEffect(() => {
     const fetchData = async () => {
       try {
-        // Call the Rust function to read the directory
+        // todo: make it read the metadata of the files and then display shit like name, description, source, etc.
         const contents = await invoke('read_directory', { path: './modules' });
         setFilesList(contents as string[]); // Assuming the result is a list of file names
       } catch (err) {

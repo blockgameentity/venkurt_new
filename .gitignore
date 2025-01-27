@@ -1,1 +1,3 @@
-repo/.idea/.idea.venkurt/.idea/workspace.xml
+repo/.idea/
+builder/builder.exe
+dist/

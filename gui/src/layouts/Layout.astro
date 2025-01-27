@@ -1,5 +1,5 @@
 ---
-import ReactLayout from '../components/layout.tsx'; // Adjust the path to your React layout file
+import ReactLayout from '../components/layout.tsx';
 ---
 
 <!doctype html>
@@ -10,6 +10,12 @@ import ReactLayout from '../components/layout.tsx'; // Adjust the path to your R
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="generator" content={Astro.generator} />
     <title>venkurt</title>
+    <style>
+      /* idk how to remove it the shadcn way. it should just remove itself by default if the sidebar is set as collapsible=none */
+      button[data-sidebar="trigger"] {
+        display: none;
+      }
+    </style>
   </head>
   <body class="dark h-screen flex">
     <ReactLayout client:load>
