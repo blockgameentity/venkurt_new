@@ -184,9 +184,8 @@ func main() {
 	os.Mkdir("dist", os.ModePerm)
 	copyFile(AbsolutePath + "/gui/src-tauri/target/release/gui.exe", AbsolutePath + "/dist/venkurt.exe")
 	CopyFolder(AbsolutePath + "/repo/venkurt/bin/Release/net9.0/win-x64/publish", AbsolutePath + "/dist/backend")
-	//os.Rename(AbsolutePath + "/dist/backend/git2-3f4182d.dll", AbsolutePath + "/dist/backend/")
-
-	CopyFolder(AbsolutePath + "/repo/venkurt/Modules/bin/Release/net9.0/win-x64/publish", AbsolutePath + "/dist/backend/modules")
+	copyFile(AbsolutePath + "/dist/backend/git2-3f4182d.dll", AbsolutePath + "/dist/backend/git2-a418d9d.dll")
+	CopyFolder(AbsolutePath + "/repo/venkurt/Modules/bin/Release/net9.0", AbsolutePath + "/dist/backend/modules")
 
 	log.Println("Build completed successfully!")
 }

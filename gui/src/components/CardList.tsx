@@ -10,9 +10,8 @@ const CardList = ({ searchTerm }: { searchTerm: string }) => {
   useEffect(() => {
     const fetchData = async () => {
       try {
-        // todo: make it read the metadata of the files and then display shit like name, description, source, etc.
-        const contents = await invoke('read_directory', { path: './modules' });
-        setFilesList(contents as string[]); // Assuming the result is a list of file names
+        const contents = await invoke('read_directory', { path: './backend/modules' });
+        setFilesList(contents as string[]);
       } catch (err) {
         setError("Failed to load files");
         console.error(err);
@@ -34,7 +33,7 @@ const CardList = ({ searchTerm }: { searchTerm: string }) => {
 
   // Filter files based on search term
   const filteredFiles = filesList.filter((file) =>
-    file.toLowerCase().includes(searchTerm.toLowerCase())
+    file.toLowerCase().includes(searchTerm.toLowerCase()) && file.toLowerCase().includes(".dll")
   );
 
   return (
