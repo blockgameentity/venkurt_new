@@ -1,3 +1,5 @@
 repo/.idea/
 builder/builder.exe
+builder/bin/
+builder/obj/
 dist/
