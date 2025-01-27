@@ -33,7 +33,7 @@ const CardList = ({ searchTerm }: { searchTerm: string }) => {
 
   // Filter files based on search term
   const filteredFiles = filesList.filter((file) =>
-    file.toLowerCase().includes(searchTerm.toLowerCase()) && file.toLowerCase().includes(".dll")
+    file.toLowerCase().includes(searchTerm.toLowerCase()) && file.toLowerCase().endsWith(".dll")
   );
 
   return (

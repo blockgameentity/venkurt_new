@@ -154,6 +154,7 @@ func copyFile(src, dst string) error {
 func main() {
 	os.RemoveAll(AbsolutePath + "/repo/venkurt/Modules/bin/")
 	os.RemoveAll(AbsolutePath + "/repo/venkurt/Modules/obj/")
+	
 	installRequirements()
 
 	var wg sync.WaitGroup
@@ -186,6 +187,7 @@ func main() {
 	CopyFolder(AbsolutePath + "/repo/venkurt/bin/Release/net9.0/win-x64/publish", AbsolutePath + "/dist/backend")
 	copyFile(AbsolutePath + "/dist/backend/git2-3f4182d.dll", AbsolutePath + "/dist/backend/git2-a418d9d.dll")
 	CopyFolder(AbsolutePath + "/repo/venkurt/Modules/bin/Release/net9.0", AbsolutePath + "/dist/backend/modules")
+	os.Remove(AbsolutePath + "/dist/backend/modules/venkurt.dll")
 
 	log.Println("Build completed successfully!")
 }
