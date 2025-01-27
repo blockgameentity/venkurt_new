@@ -1,6 +1,7 @@
 use tauri::command;
 use std::fs;
 use std::path::Path;
+use std::process::Command;
 
 #[command]
 fn read_directory(path: String) -> Result<Vec<String>, String> {
@@ -26,12 +27,20 @@ fn read_directory(path: String) -> Result<Vec<String>, String> {
     }
 }
 
+#[command]
+fn install_btn_on_click() {
+    Command::new("./venkurt")
+            .current_dir("./backend")
+            .output()
+            .expect("Failed to execute command");
+}
+
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
     tauri::Builder::default()
         .plugin(tauri_plugin_fs::init())
         .plugin(tauri_plugin_opener::init())
-        .invoke_handler(tauri::generate_handler![read_directory])
+        .invoke_handler(tauri::generate_handler![read_directory, install_btn_on_click])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");
 }
