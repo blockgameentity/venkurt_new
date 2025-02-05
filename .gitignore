@@ -3,3 +3,6 @@ builder/builder.exe
 builder/bin/
 builder/obj/
 dist/
+gui/gui/obj/
+gui/gui/bin/
+gui/.idea/
