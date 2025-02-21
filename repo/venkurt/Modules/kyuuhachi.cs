@@ -1,6 +1,10 @@
-﻿using System;
+﻿// ReSharper disable RedundantUsingDirective
+using System;
 using System.IO;
 using venkurt;
+// ReSharper disable InconsistentNaming
+// ReSharper disable UnusedType.Global
+#pragma warning disable CS8981 // The type name only contains lower-cased ascii characters. Such names may become reserved for the language.
 
 namespace venkurt.Modules;
 

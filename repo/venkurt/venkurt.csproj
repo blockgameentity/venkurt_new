@@ -15,7 +15,7 @@
     </ItemGroup>
 
     <ItemGroup>
-      <None Update="Etc\phil.patch">
+      <None Update="Etc\**">
         <CopyToOutputDirectory>Always</CopyToOutputDirectory>
       </None>
     </ItemGroup>
@@ -25,21 +25,4 @@
         <HintPath>..\..\libgit2sharp\repo\artifacts\bin\LibGit2Sharp\release\LibGit2Sharp.dll</HintPath>
       </Reference>
     </ItemGroup>
-
-    <ItemGroup>
-      <None Include="Etc\desuStuff\phil.patch">
-        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-      </None>
-    </ItemGroup>
-
-    <ItemGroup>
-      <None Include="Etc\desuStuff\downmix\index.ts">
-        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-      </None>
-      <None Include="Etc\desuStuff\fake-deafen\index.tsx">
-        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-      </None>
-    </ItemGroup>
-
-
 </Project>

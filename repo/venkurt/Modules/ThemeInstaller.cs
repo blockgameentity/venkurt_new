@@ -1,6 +1,8 @@
-﻿using System;
+﻿// ReSharper disable RedundantUsingDirective
+using System;
 using System.IO;
 using venkurt;
+// ReSharper disable UnusedType.Global
 
 namespace venkurt.Modules;
 

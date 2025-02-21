@@ -2,6 +2,8 @@
 using System;
 using System.IO;
 using venkurt;
+// ReSharper disable InconsistentNaming
+// ReSharper disable UnusedType.Global
 
 namespace venkurt.Modules;
 
