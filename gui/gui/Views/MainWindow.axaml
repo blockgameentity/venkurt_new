@@ -1,0 +1,44 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:ui="using:FluentAvalonia.UI.Controls"
+        xmlns:uip="using:FluentAvalonia.UI.Controls.Primitives"
+        xmlns:core="using:FluentAvalonia.Core"
+        xmlns:sys="using:System"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="gui.MainWindow"
+        Title="venkurt"
+        Width="1200"
+        Height="700">
+ <Grid RowDefinitions="*,*">
+     <ui:NavigationView Grid.Row="0"
+                        Name="NavigateView"
+                        IsPaneToggleButtonVisible="False"
+                        IsSettingsVisible="False"
+                        PaneDisplayMode="LeftCompact">
+
+
+         <ui:NavigationView.MenuItems>
+             <ui:NavigationViewItem>
+                 <ui:NavigationViewItem.Content>
+                     <ui:SymbolIcon Symbol="Home"
+                                    Height="14"
+                                    Width="14"
+                                    ToolTip.Tip="Home" Name="HomeBtn" Tapped="HomeBtn_OnTapped" />
+                 </ui:NavigationViewItem.Content>
+             </ui:NavigationViewItem>
+             <ui:NavigationViewItem>
+                 <ui:NavigationViewItem.Content>
+                     <ui:SymbolIcon Symbol="Code"
+                                    Height="14"
+                                    Width="14"
+                                    ToolTip.Tip="Modules" Name="ModulesBtn" Tapped="ModulesBtn_OnTapped" />
+                 </ui:NavigationViewItem.Content>
+             </ui:NavigationViewItem>
+         </ui:NavigationView.MenuItems>
+     </ui:NavigationView>
+     
+     <Panel Grid.Row="0" Name="MainView"></Panel>
+ </Grid>
+</Window>
