@@ -6,39 +6,24 @@
         xmlns:uip="using:FluentAvalonia.UI.Controls.Primitives"
         xmlns:core="using:FluentAvalonia.Core"
         xmlns:sys="using:System"
+        xmlns:views="clr-namespace:gui.Views"
         mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
         x:Class="gui.MainWindow"
         Title="venkurt"
-        Width="1200"
-        Height="700">
- <Grid RowDefinitions="*,*">
-     <ui:NavigationView Grid.Row="0"
-                        Name="NavigateView"
-                        IsPaneToggleButtonVisible="False"
-                        IsSettingsVisible="False"
-                        PaneDisplayMode="LeftCompact">
-
-
-         <ui:NavigationView.MenuItems>
-             <ui:NavigationViewItem>
-                 <ui:NavigationViewItem.Content>
-                     <ui:SymbolIcon Symbol="Home"
-                                    Height="14"
-                                    Width="14"
-                                    ToolTip.Tip="Home" Name="HomeBtn" Tapped="HomeBtn_OnTapped" />
-                 </ui:NavigationViewItem.Content>
-             </ui:NavigationViewItem>
-             <ui:NavigationViewItem>
-                 <ui:NavigationViewItem.Content>
-                     <ui:SymbolIcon Symbol="Code"
-                                    Height="14"
-                                    Width="14"
-                                    ToolTip.Tip="Modules" Name="ModulesBtn" Tapped="ModulesBtn_OnTapped" />
-                 </ui:NavigationViewItem.Content>
-             </ui:NavigationViewItem>
-         </ui:NavigationView.MenuItems>
-     </ui:NavigationView>
-     
-     <Panel Grid.Row="0" Name="MainView"></Panel>
- </Grid>
+        Width="1280" MaxWidth="1280"
+        Height="720" MaxHeight="720"
+        CanResize="False">
+    
+    <Grid Margin="0 30 0 0">
+        <ui:NavigationView x:Name="Nav" Height="800"
+                                 PaneDisplayMode="LeftCompact" IsPaneOpen="False"
+                                 IsBackButtonVisible="False" PaneTitle="venkurt" IsSettingsVisible="False" IsPaneToggleButtonVisible="False">
+            <ui:NavigationView.MenuItems>
+                <ui:NavigationViewItem Content="Home" Name="HomeViewItem" Tag="Home" IconSource="Home" Tapped="HomeViewItem_OnTapped" />
+                <ui:NavigationViewItem Content="Modules" Name="ModulesViewItem" Tag="Modules" IconSource="Code" Tapped="ModulesViewItem_OnTapped" />
+                <ui:NavigationViewItem Content="Store" Name="StoreViewItem" Tag="Store" IconSource="Shop" Tapped="StoreViewItem_OnTapped" />
+            </ui:NavigationView.MenuItems>
+        </ui:NavigationView>
+        <Grid Name="UcManager" Margin="60 -35 0 0"><views:HomeForm /></Grid>
+    </Grid>
 </Window>
