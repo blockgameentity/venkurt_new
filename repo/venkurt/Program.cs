@@ -1,18 +1,22 @@
-﻿using System.IO;
-using venkurt;
+﻿using venkurt;
 
 if (Directory.Exists("random"))
     DeleteDirectoryRecursively("random");
 
 Builder.InitBun();
 
-if (!Directory.Exists(Builder.GetPath()))
-{
+/*if (!Directory.Exists(Builder.GetPath()))
+{*/
     //Directory.CreateDirectory(Builder.GetPath());
+
+// temporary measure ig
+if (Directory.Exists("equicord"))
+    DeleteDirectoryRecursively("equicord");
+
     Git.Clone("https://github.com/equicord/equicord", Builder.GetPath());
-}
+/*}
 else
-    Git.Pull(Builder.GetPath());
+    Git.Pull(Builder.GetPath());*/
 
 Builder.Install();
 

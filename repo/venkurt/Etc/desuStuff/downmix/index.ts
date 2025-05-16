@@ -2,9 +2,6 @@ import { definePluginSettings } from "@api/Settings";
 import { Devs } from "@utils/constants";
 import definePlugin, { OptionType } from "@utils/types";
 
-import Plugin from "../betterMicrophone.desktop/index";
-import { addSettingsPanelButton, removeSettingsPanelButton, StereoIcon } from "../philsPluginLibrary";
-
 const settings = definePluginSettings({
     downmix: {
         type: OptionType.BOOLEAN,
@@ -44,7 +41,6 @@ export default definePlugin({
     settings,
     start() {
         valueDownmix = settings.store.downmix ? "0" : "1";
-        addSettingsPanelButton({ name: "downmix", icon: StereoIcon, tooltipText: "Mono Output", onClick: downmix });
         update();
     },
     stop() {

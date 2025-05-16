@@ -8,15 +8,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1e12356f-6aec-4d8c-8a4f-3856c255e206" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/venkurt/Modules/splitLargeMessages.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/venkurt/Utils.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../builder/builder.sln" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.venkurt/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.venkurt/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/venkurt/Git.cs" beforeDir="false" afterPath="$PROJECT_DIR$/venkurt/Git.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/venkurt/Modules/ThemeInstaller.cs" beforeDir="false" afterPath="$PROJECT_DIR$/venkurt/Modules/ThemeInstaller.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/venkurt/Modules/d3sox.cs" beforeDir="false" afterPath="$PROJECT_DIR$/venkurt/Modules/d3sox.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/venkurt/Modules/desuStuff.cs" beforeDir="false" afterPath="$PROJECT_DIR$/venkurt/Modules/desuStuff.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/venkurt/Modules/kyuuhachi.cs" beforeDir="false" afterPath="$PROJECT_DIR$/venkurt/Modules/kyuuhachi.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/venkurt/Builder.cs" beforeDir="false" afterPath="$PROJECT_DIR$/venkurt/Builder.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/venkurt/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/venkurt/Program.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -67,8 +61,13 @@
       <option name="WORKING_DIRECTORY" value="" />
       <option name="PASS_PARENT_ENVS" value="1" />
       <option name="USE_EXTERNAL_CONSOLE" value="0" />
+      <option name="ENV_FILE_PATHS" value="" />
+      <option name="REDIRECT_INPUT_PATH" value="" />
+      <option name="PTY_MODE" value="Auto" />
       <option name="USE_MONO" value="0" />
       <option name="RUNTIME_ARGUMENTS" value="" />
+      <option name="AUTO_ATTACH_CHILDREN" value="0" />
+      <option name="MIXED_MODE_DEBUG" value="0" />
       <option name="PROJECT_PATH" value="$PROJECT_DIR$/venkurt/venkurt.csproj" />
       <option name="PROJECT_EXE_PATH_TRACKING" value="1" />
       <option name="PROJECT_ARGUMENTS_TRACKING" value="1" />
@@ -94,6 +93,7 @@
       <workItem from="1735343056094" duration="359000" />
       <workItem from="1735347495010" duration="4556000" />
       <workItem from="1740155413334" duration="561000" />
+      <workItem from="1747425402361" duration="122000" />
     </task>
     <task id="LOCAL-00001" summary="fix">
       <option name="closed" value="true" />
@@ -133,5 +133,23 @@
     <MESSAGE value="aaa" />
     <MESSAGE value="fix nigger" />
     <option name="LAST_COMMIT_MESSAGE" value="fix nigger" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.OperationCanceledException" breakIfHandledByOtherCode="false" displayValue="System.OperationCanceledException" />
+          <option name="timeStamp" value="1" />
+        </breakpoint>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.Threading.Tasks.TaskCanceledException" breakIfHandledByOtherCode="false" displayValue="System.Threading.Tasks.TaskCanceledException" />
+          <option name="timeStamp" value="2" />
+        </breakpoint>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.Threading.ThreadAbortException" breakIfHandledByOtherCode="false" displayValue="System.Threading.ThreadAbortException" />
+          <option name="timeStamp" value="3" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>
