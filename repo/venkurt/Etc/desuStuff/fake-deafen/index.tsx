@@ -53,6 +53,7 @@ function fakeDeafenToggleButton() {
             icon={makeDeafenIcon(fakeD)}
             role="switch"
             aria-checked={!fakeD}
+            redGlow={!fakeD}
             onClick={() => {
                 fakeD = !fakeD;
                 deafen();
